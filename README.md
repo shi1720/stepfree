@@ -42,6 +42,8 @@ cd ..
 
 The self-test checks contrast math, scanner deltas, content-loss detection and unchanged-page integrity. It runs a browser against synthetic local files and makes no paid model calls. GitHub Actions runs the same deterministic checks.
 
+This project is tested with BrowserStack. The `08-shelter` fixture was smoke-tested in Chrome 159 on macOS through BrowserStack Live.
+
 ## Try a repair
 
 From the repository root after setup:
